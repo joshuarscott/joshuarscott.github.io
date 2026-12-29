@@ -55,6 +55,7 @@ img { display: block; max-width: 100%; height: auto; }
 .project-toggle:hover { background: rgb(255 255 255 / 5%); }
 .project-toggle:focus-visible { outline: 3px solid currentColor; outline-offset: -6px; }
 .case-head a { position: relative; z-index: 2; }
+.project-links { display: flex; flex-wrap: wrap; column-gap: 1.25rem; }
 .toggle-hint { grid-column: 1 / -1; display: flex; align-items: center; justify-content: center; gap: .6rem; padding-top: .9rem; border-top: 1px solid rgb(48 33 13 / 25%); font-size: .875rem; font-weight: 650; }
 .toggle-hint::after { content: ""; width: .5rem; height: .5rem; border-right: 2px solid; border-bottom: 2px solid; transform: translateY(-.15rem) rotate(45deg); }
 .case-head:has([aria-expanded="true"]) .toggle-hint::after { transform: translateY(.15rem) rotate(225deg); }
@@ -230,7 +231,10 @@ img { display: block; max-width: 100%; height: auto; }
           <h2 id="suncompass-title">SunCompass</h2>
           <p class="summary">Can two cameras tell how they’re pointed when they see completely different scenes?</p>
           <p class="purpose">Outdoor cameras can face different directions and share no landmarks. SunCompass explores whether the sun can give robots another way to tell how their cameras are oriented.</p>
-          <a href="https://github.com/suncompass-org/suncompass">View SunCompass on GitHub <span aria-hidden="true">↗</span></a>
+          <div class="project-links">
+            <a href="https://github.com/suncompass-org/suncompass">The project <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/suncompass-org/suncompass/pulls?q=is%3Apr+author%3Ajoshuarscott">My contributions <span aria-hidden="true">↗</span></a>
+          </div>
         </div>
         <figure class="project-reference sun-reference">
           <div class="reference-diagram" aria-hidden="true">
